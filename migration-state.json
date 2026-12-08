@@ -1,1 +1,1 @@
-{"protocol":1,"tid":"test","state":"importing","syncGen":1,"headSeq":15,"acceptedPushesSinceActivation":0,"migrationId":"c7c6f00430cec0a9ae7226e66985f991","sourceAud":"http://localhost/projects/api-base/api","workingGeneration":4,"importAfter":""}
+{"protocol":1,"tid":"test","state":"ready","syncGen":1,"headSeq":15,"acceptedPushesSinceActivation":0,"migrationId":"c7c6f00430cec0a9ae7226e66985f991","sourceAud":"http://localhost/projects/api-base/api","workingGeneration":4,"importAfter":"01M80Y8H7XVJNV3DFCSCQD7JX6","sourceHeadSeq":19}
